@@ -1,10 +1,21 @@
 {
   "name": "dialog",
+  "manifestVersion": 1,
+  "wefter": ">=1.1 <2",
+  "platforms": [
+    "android",
+    "ios"
+  ],
   "permissions": {
     "android": [],
     "ios": {}
   },
-  "methods": ["alert", "confirm", "prompt", "toast"],
+  "methods": [
+    "alert",
+    "confirm",
+    "prompt",
+    "toast"
+  ],
   "hooks": [],
   "events": []
 }
